@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /progress/
+
+Sitemap: https://iftikhar15.github.io/alleng/sitemap.xml
